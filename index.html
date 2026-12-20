@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- ✏️ EDITA 1/4: reemplaza la URL de tu Worker en connect-src (misma URL que en js/config.js) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self' https://TU-WORKER.TU-SUBDOMINIO.workers.dev; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Árbol de cartas · Navidad</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/guard.js"></script>
+</head>
+<body>
+<canvas id="c" aria-label="Árbol de Navidad en 3D"></canvas>
+<main id="ui"></main>
+<footer>
+  <a href="https://github.com/vania-db" rel="noopener noreferrer" target="_blank">GitHub</a>
+  <a href="https://www.linkedin.com/in/vania-dominguez-ew7" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+  <span>Proyecto de portafolio BTS SIO SLAM</span>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

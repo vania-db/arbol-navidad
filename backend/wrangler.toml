@@ -1,0 +1,12 @@
+name = "arbol-api"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# ✏️ Tu origen de GitHub Pages (sin ruta). Varios separados por coma.
+ALLOWED_ORIGIN = "https://github.com/vania-db"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arbol"
+database_id = "PEGA_AQUI_EL_ID"   # lo imprime: npx wrangler d1 create arbol
